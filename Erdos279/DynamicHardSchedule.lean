@@ -16,7 +16,7 @@ agrees with the recursively read old classes, and packages the result as a
 namespace Erdos279
 
 /-- The controller annulus used at recursive stage `j`. -/
-noncomputable def dynamicHardAnnulus
+noncomputable abbrev dynamicHardAnnulus
     (h L : Prime) (R : Finset Nat)
     (H : Finset Prime) (k : Nat)
     (scale : Nat → Nat) (j : Nat) : Finset Prime :=

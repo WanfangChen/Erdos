@@ -418,7 +418,7 @@ theorem index_log_div_shift_tendsto_one :
           Real.log (indexShiftValue n) -
             Real.log (n : Real))
         atTop (nhds 0) := by
-    simpa [indexShiftValue] using
+    simpa [indexShiftValue, Function.comp_def] using
       (Real.tendsto_log_comp_add_sub_log 2).comp
         tendsto_natCast_atTop_atTop
   have hIndexLogTop :

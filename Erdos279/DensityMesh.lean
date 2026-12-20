@@ -253,7 +253,7 @@ theorem card_reducedResidues (L : Prime) :
   rw [reducedResidues, ← Nat.totient_eq_card_coprime]
   exact Nat.totient_prime L.natPrime
 
-private theorem reducedResidueSubset_exists
+theorem reducedResidueSubset_exists
     (L : Prime) (m : Nat) (hm : m ≤ L.1 - 1) :
     ∃ R : Finset Nat,
       R ⊆ reducedResidues L ∧ R.card = m := by

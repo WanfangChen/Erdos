@@ -51,7 +51,7 @@ theorem prod_one_sub_le_exp_neg_sum
   calc
     (∏ i ∈ s, (1 - x i)) ≤
         ∏ i ∈ s, Real.exp (-x i) := by
-      apply Finset.prod_le_prod
+      apply Finset.prod_le_prod₀
       · intro i hi
         exact sub_nonneg.mpr (hx1 i hi)
       · intro i _hi

@@ -115,7 +115,7 @@ theorem mobius_scaledMain_error_bound
               |floorQ - realQ| * |slowX| := by
           rw [abs_mul, abs_mul, abs_of_nonneg hfloor]
         _ ≤ floorQ * |slowQ - slowX| + 1 * |slowX| := by
-          exact add_le_add (le_refl _)
+          exact _root_.add_le_add (le_refl _)
             (mul_le_mul_of_nonneg_right hround (abs_nonneg slowX))
         _ = floorQ * |slowQ - slowX| + |slowX| := by ring
 

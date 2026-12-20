@@ -1,6 +1,7 @@
 module
 
 public import Erdos279.SquarefreeDivisorIndexing
+public import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 @[expose] public section

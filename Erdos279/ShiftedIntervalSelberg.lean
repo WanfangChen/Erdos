@@ -93,7 +93,8 @@ theorem shiftedIntervalSelbergSieve_siftedSum_eq
   unfold BoundingSieve.siftedSum
   simp only [shiftedIntervalSelbergSieve]
   rw [Finset.sum_image]
-  · simp [Nat.coprime_comm]
+  · rw [← Finset.sum_filter, Finset.sum_const, nsmul_eq_mul, mul_one]
+    simp [Nat.coprime_comm]
   · intro a _ha b _hb hab
     exact Nat.add_left_cancel hab
 

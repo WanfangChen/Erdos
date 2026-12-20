@@ -243,7 +243,7 @@ theorem hasPrimeCountingAsymptotic_exists_mem_finset
         atTop
         (nhds (∑ a ∈ R, density a)) := by
     exact
-      tendsto_finset_sum R
+      tendsto_finsetSum R
         (fun a ha => by
           simpa [HasPrimeCountingAsymptotic] using
             hAsymptotic a ha)

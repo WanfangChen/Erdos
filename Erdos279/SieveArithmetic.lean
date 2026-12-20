@@ -147,7 +147,7 @@ theorem subsetMobiusDensity_eq_prod (d : Finset Prime) :
           primeSubsetModulus (insert p d) =
             p.1 * primeSubsetModulus d := by
         simp [primeSubsetModulus, hpd]
-      rw [subsetMobiusDensity, Finset.card_insert_of_not_mem hpd,
+      rw [subsetMobiusDensity, Finset.card_insert_of_notMem hpd,
         hmodinsert, pow_succ, Finset.prod_insert hpd]
       rw [← ih]
       rw [subsetMobiusDensity]

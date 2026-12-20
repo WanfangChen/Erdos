@@ -320,7 +320,7 @@ noncomputable def primeAvoidingResiduesInsertEquiv
         a.1 < p.1 * Q := by
       have ha :=
         mem_primeAvoidingResidues.mp a.2
-      simpa [primeSubsetModulus,
+      simpa [Q, primeSubsetModulus,
         Finset.prod_insert hpH] using ha.1
     have hcLt :
         c < p.1 * Q :=

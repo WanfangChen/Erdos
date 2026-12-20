@@ -15,43 +15,10 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Build and replay-check the compiled environment
-        id: build
         uses: leanprover/lean-action@v1
         with:
           build: true
           leanchecker: true
-
-      - name: Locate downstream migration errors if the build stopped early
-        if: failure() && steps.build.outcome == 'failure' && github.ref == 'refs/heads/agent/palomar-erdos-279'
-        run: |
-          python3 - <<'PY'
-          import pathlib, re, graphlib
-          modules = {}
-          deps = {}
-          imports = set()
-          for path in pathlib.Path("Erdos279").rglob("*.lean"):
-              name = ".".join(path.with_suffix("").parts)
-              if name == "Erdos279.Audit":
-                  continue
-              text = path.read_text()
-              names = re.findall(r"(?m)^public import (\S+)", text)
-              deps[name] = {d for d in names if d.startswith("Erdos279.")}
-              imports.update(set(names) - deps[name])
-              modules[name] = text
-          with open("MigrationDiagnostics.lean", "w") as f:
-              print("module", file=f)
-              for dep in sorted(imports):
-                  print("public import", dep, file=f)
-              print("@[expose] public section", file=f)
-              for i, name in enumerate(graphlib.TopologicalSorter(deps).static_order()):
-                  src = modules[name].split("@[expose] public section", 1)
-                  if len(src) == 1:
-                      continue
-                  print(f"section Part{i}\n-- source {name} {src[0].count(chr(10))+1}", file=f)
-                  print(src[1], file=f)
-                  print(f"end Part{i}", file=f)
-          PY
-          lake env lean MigrationDiagnostics.lean
 
       - name: Reject unfinished proof placeholders
         shell: bash

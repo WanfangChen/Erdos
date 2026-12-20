@@ -18,24 +18,22 @@ sources:
   - title: "One residue class modulo each prime can cover every sufficiently large integer"
     authors: [Wanfang Chen]
     id: "https://github.com/WanfangChen/Erdos/blob/585b714d5146fc12926dbff54bc0afd765452481/paper.pdf"
-    type: manuscript
-    relationship: adapts
+    type: paper
+    relationship: formalizes
     note: >-
       The formal proof gives the main theorem. It uses a direct two-residue
       Selberg sieve for one estimate in the construction.
   - title: "Erdős Problem 279"
     id: "https://www.erdosproblems.com/279"
-    type: problem
+    type: other
     relationship: background
     contributors:
       - name: Paul Erdős
         role: problem proposer
-  - title: "Formal Conjectures, problem 279"
-    id: "https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/ErdosProblems/279.lean"
-    type: formal statement
-    relationship: background
-    note: The compared proposition follows this encoding of the question.
 related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/ErdosProblems/279.lean"
+    relationship: builds-on
+    note: The compared proposition follows the Formal Conjectures statement.
   - id: "https://github.com/WanfangChen/Erdos/tree/585b714d5146fc12926dbff54bc0afd765452481"
     relationship: builds-on
     note: >-
