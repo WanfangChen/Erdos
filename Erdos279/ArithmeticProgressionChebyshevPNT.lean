@@ -61,7 +61,7 @@ theorem tendsto_floor_add_one_div_self_ap :
         filter_upwards [eventually_gt_atTop 0] with x hx hzero
         simp only [_root_.id] at hzero
         exact hx.ne' hzero)).1 hfloor'
-  simpa only [Nat.cast_add, Nat.cast_one, id_eq] using htendsto
+  simpa only [Nat.cast_add, Nat.cast_one] using! htendsto
 
 /-- Division by a nonzero constant preserves theta order. -/
 theorem isTheta_self_div_const_ap

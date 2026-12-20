@@ -37,7 +37,7 @@ theorem causal_backup_witness
   · refine ⟨h, ?_, ?_⟩
     · simpa using Nat.le_trans (Nat.le_of_lt hpLarge)
         (Nat.le_add_right p.1 1)
-    · simpa [hah] using hpG
+    · simpa [hah, InControllerProgression] using hpG
   · rcases hfactor hcgt with ⟨d, hdc⟩
     have hcle : d.1 ≤ c :=
       Nat.le_of_dvd (Nat.lt_of_lt_of_le Nat.zero_lt_one hcpos) hdc
