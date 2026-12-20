@@ -1,4 +1,8 @@
-import Erdos279.PrimePoolInfinitude
+module
+
+public import Erdos279.PrimePoolInfinitude
+
+@[expose] public section
 
 /-!
 # Prime-counting asymptotics

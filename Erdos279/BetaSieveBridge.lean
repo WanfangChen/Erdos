@@ -1,5 +1,9 @@
-import Erdos279.SquarefreeDivisorIndexing
-import Erdos279.UpperSieveCombinatorics
+module
+
+public import Erdos279.SquarefreeDivisorIndexing
+public import Erdos279.UpperSieveCombinatorics
+
+@[expose] public section
 
 /-!
 # Natural beta-sieve weights and subset weights

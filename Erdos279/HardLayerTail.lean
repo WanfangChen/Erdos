@@ -1,4 +1,8 @@
-import Erdos279.HardLayerCounting
+module
+
+public import Erdos279.HardLayerCounting
+
+@[expose] public section
 
 /-!
 # Elementary bound for the high-exponent hard tail

@@ -1,5 +1,9 @@
-import Erdos279.PeriodicPrimePool
-import Erdos279.PrimeTargetMatching
+module
+
+public import Erdos279.PeriodicPrimePool
+public import Erdos279.PrimeTargetMatching
+
+@[expose] public section
 
 /-!
 # From an asymptotic prime ratio to a collision-free matching

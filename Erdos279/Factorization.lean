@@ -1,4 +1,8 @@
-import Erdos279.ControllerValidity
+module
+
+public import Erdos279.ControllerValidity
+
+@[expose] public section
 
 /-!
 Elementary factorization lemmas needed by the controller construction.

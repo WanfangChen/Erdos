@@ -1,5 +1,9 @@
-import Mathlib.Data.Nat.Factorization.Basic
-import Erdos279.AnalyticDefinitions
+module
+
+public import Mathlib.Data.Nat.Factorization.Basic
+public import Erdos279.AnalyticDefinitions
+
+@[expose] public section
 
 /-!
 # Canonical decomposition of hard targets

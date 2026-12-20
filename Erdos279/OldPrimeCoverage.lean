@@ -1,4 +1,8 @@
-import Erdos279.HardPairingSchedule
+module
+
+public import Erdos279.HardPairingSchedule
+
+@[expose] public section
 
 /-!
 # Coverage by the frozen old-prime classes

@@ -1,5 +1,9 @@
-import Erdos279.DynamicHardScheduleData
-import Erdos279.GeometricHardSchedule
+module
+
+public import Erdos279.DynamicHardScheduleData
+public import Erdos279.GeometricHardSchedule
+
+@[expose] public section
 
 /-!
 # Sampling the uniform sieve estimate on a geometric scale

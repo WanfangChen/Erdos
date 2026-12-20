@@ -1,4 +1,8 @@
-import Erdos279.CausalUpdate
+module
+
+public import Erdos279.CausalUpdate
+
+@[expose] public section
 
 /-!
 # Finite batches of causal controller updates

@@ -1,4 +1,8 @@
-import Erdos279.FixedProgressionPNT
+module
+
+public import Erdos279.FixedProgressionPNT
+
+@[expose] public section
 
 /-!
 # Fixed-progression PNT for complementary prime targets

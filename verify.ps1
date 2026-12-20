@@ -1,12 +1,7 @@
 $ErrorActionPreference = "Stop"
 
 $projectDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$localLake = Join-Path $env:USERPROFILE `
-  ".elan\toolchains\leanprover--lean4---v4.27.0-rc1\bin\lake.exe"
-
-if (-not (Test-Path -LiteralPath $localLake)) {
-  throw "Pinned Lean 4.27.0-rc1 toolchain not found at $localLake"
-}
+$localLake = (Get-Command lake -CommandType Application -ErrorAction Stop).Source
 
 Push-Location $projectDir
 try {
@@ -22,6 +17,7 @@ try {
 
   $sourceFiles = @(
     Get-Item -LiteralPath "Erdos279.lean"
+    Get-Item -LiteralPath "Solution.lean"
     Get-ChildItem -LiteralPath "Erdos279" -Recurse -Filter "*.lean"
   )
   $forbidden = $sourceFiles |

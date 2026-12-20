@@ -1,5 +1,9 @@
-import Erdos279.BaseCoverage
-import Erdos279.SmoothHard
+module
+
+public import Erdos279.BaseCoverage
+public import Erdos279.SmoothHard
+
+@[expose] public section
 
 /-!
 # Elementary completion with only the two genuine coverage inputs exposed

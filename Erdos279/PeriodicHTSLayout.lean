@@ -1,5 +1,9 @@
-import Erdos279.PrimeTargetConstruction
-import Erdos279.ConstructionPartition
+module
+
+public import Erdos279.PrimeTargetConstruction
+public import Erdos279.ConstructionPartition
+
+@[expose] public section
 
 /-!
 # The concrete `H/T/S/outside` partition

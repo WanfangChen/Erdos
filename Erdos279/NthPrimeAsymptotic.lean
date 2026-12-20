@@ -1,4 +1,8 @@
-import Erdos279.PrimeSetEnumeration
+module
+
+public import Erdos279.PrimeSetEnumeration
+
+@[expose] public section
 
 /-!
 # Nth-prime asymptotics imply the matching ratio

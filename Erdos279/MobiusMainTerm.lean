@@ -1,4 +1,8 @@
-import Erdos279.DivisionRounding
+module
+
+public import Erdos279.DivisionRounding
+
+@[expose] public section
 
 /-!
 # Frozen main term in the local-density divisor sum

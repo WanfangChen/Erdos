@@ -1,6 +1,10 @@
-import Erdos279.ControllerReservoirPNT
-import Mathlib.Analysis.SpecificLimits.FloorPow
-import Mathlib.Algebra.Order.Floor.Semifield
+module
+
+public import Erdos279.ControllerReservoirPNT
+public import Mathlib.Analysis.SpecificLimits.FloorPow
+public import Mathlib.Algebra.Order.Floor.Semifield
+
+@[expose] public section
 
 /-!
 # Linear rescaling of the shifted prime-counting scale

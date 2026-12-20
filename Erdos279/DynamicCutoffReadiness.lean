@@ -1,4 +1,8 @@
-import Erdos279.DynamicHardSchedule
+module
+
+public import Erdos279.DynamicHardSchedule
+
+@[expose] public section
 
 /-!
 # Preparing the base assignment and proving cutoff readiness

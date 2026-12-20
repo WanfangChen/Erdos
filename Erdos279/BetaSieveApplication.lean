@@ -1,5 +1,9 @@
-import Erdos279.BetaSieveBridge
-import Erdos279.GlobalOldPrimeSieve
+module
+
+public import Erdos279.BetaSieveBridge
+public import Erdos279.GlobalOldPrimeSieve
+
+@[expose] public section
 
 /-!
 # Applying natural beta-sieve weights to the old-prime sieve

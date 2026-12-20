@@ -1,5 +1,9 @@
-import Erdos279.CountingToImplicitNth
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Erdos279.CountingToImplicitNth
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-!
 # The logarithm-ratio inversion lemma

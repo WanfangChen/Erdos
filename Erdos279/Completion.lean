@@ -1,4 +1,8 @@
-import Erdos279.Shifted
+module
+
+public import Erdos279.Shifted
+
+@[expose] public section
 
 /-!
 # Four-case completion architecture

@@ -1,4 +1,8 @@
-import Erdos279.SieveArithmetic
+module
+
+public import Erdos279.SieveArithmetic
+
+@[expose] public section
 
 /-!
 # Infinitely many controller primes

@@ -1,4 +1,8 @@
-import Erdos279.MeshFixedProgressionPNT
+module
+
+public import Erdos279.MeshFixedProgressionPNT
+
+@[expose] public section
 
 /-!
 # From stage-count asymptotics to a geometric hard schedule

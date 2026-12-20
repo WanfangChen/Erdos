@@ -1,5 +1,9 @@
-import Erdos279.DivisorEulerSums
-import Erdos279.LocalDensityMain
+module
+
+public import Erdos279.DivisorEulerSums
+public import Erdos279.LocalDensityMain
+
+@[expose] public section
 
 /-!
 # Absolute Möbius weights on squarefree sieve moduli

@@ -1,5 +1,9 @@
-import Erdos279.External.SieveSelbergBounds
-import Mathlib.Data.Int.CardIntervalMod
+module
+
+public import Erdos279.External.SieveSelbergBounds
+public import Mathlib.Data.Int.CardIntervalMod
+
+@[expose] public section
 
 /-!
 # A Selberg bound for a translated natural interval

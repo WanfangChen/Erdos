@@ -1,6 +1,10 @@
-import Erdos279.LocalDensityMain
-import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
-import Mathlib.NumberTheory.Harmonic.EulerMascheroni
+module
+
+public import Erdos279.LocalDensityMain
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
+
+@[expose] public section
 
 /-!
 # Constants and logarithmic factors from Section 2

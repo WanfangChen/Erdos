@@ -1,5 +1,9 @@
-import Erdos279.HardTailAsymptotic
-import Erdos279.FixedPNTHardReduction
+module
+
+public import Erdos279.HardTailAsymptotic
+public import Erdos279.FixedPNTHardReduction
+
+@[expose] public section
 
 /-!
 # Reduction of the hard estimate to the main layers

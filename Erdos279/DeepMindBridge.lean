@@ -1,4 +1,8 @@
-import Erdos279.DirectUniformHardReduction
+module
+
+public import Erdos279.DirectUniformHardReduction
+
+@[expose] public section
 
 /-!
 # Bridge to the Formal Conjectures statement of Erdős Problem 279
@@ -15,8 +19,8 @@ The theorem below proves that these two encodings are logically equivalent.
 namespace Erdos279
 
 /-- The affirmative right-hand side of `FormalConjectures` theorem
-`Erdos279.erdos_279`, copied verbatim apart from its surrounding
-`answer(True) ↔ ...` wrapper. -/
+`Erdos279.erdos_279`, with the quantifiers and residue bounds of the
+current question. -/
 def DeepMindErdos279Affirmative : Prop :=
   ∀ k : Nat, k ≥ 3 →
     ∃ a : Nat → Nat, ∃ N : Nat, (∀ p : Nat, p.Prime → a p < p) ∧

@@ -1,5 +1,9 @@
-import Erdos279.NthPrimeAsymptotic
-import Mathlib.NumberTheory.LSeries.PrimesInAP
+module
+
+public import Erdos279.NthPrimeAsymptotic
+public import Mathlib.NumberTheory.LSeries.PrimesInAP
+
+@[expose] public section
 
 /-!
 # Infinitude of the two prime pools

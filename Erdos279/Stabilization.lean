@@ -1,4 +1,8 @@
-import Erdos279.CausalUpdate
+module
+
+public import Erdos279.CausalUpdate
+
+@[expose] public section
 
 /-!
 # Coordinatewise stabilization of dependent residue assignments

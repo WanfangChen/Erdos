@@ -1,6 +1,10 @@
-import Mathlib.Data.Nat.Squarefree
-import Mathlib.Data.Nat.Totient
-import Erdos279.SieveModulus
+module
+
+public import Mathlib.Data.Nat.Squarefree
+public import Mathlib.Data.Nat.Totient
+public import Erdos279.SieveModulus
+
+@[expose] public section
 
 /-!
 # Elementary arithmetic of squarefree sieve moduli

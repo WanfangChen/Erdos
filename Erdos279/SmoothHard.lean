@@ -1,4 +1,8 @@
-import Erdos279.Factorization
+module
+
+public import Erdos279.Factorization
+
+@[expose] public section
 
 /-!
 Elementary bridges between prime-factor smoothness, the controller

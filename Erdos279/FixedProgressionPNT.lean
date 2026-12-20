@@ -1,4 +1,8 @@
-import Erdos279.PrimeCountingAsymptotic
+module
+
+public import Erdos279.PrimeCountingAsymptotic
+
+@[expose] public section
 
 /-!
 # Fixed-progression PNT and the periodic pool

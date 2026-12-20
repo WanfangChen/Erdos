@@ -1,5 +1,9 @@
-import Erdos279.ConstructionPartition
-import Erdos279.Factorization
+module
+
+public import Erdos279.ConstructionPartition
+public import Erdos279.Factorization
+
+@[expose] public section
 
 /-!
 # Certified hard-target reservoir stages

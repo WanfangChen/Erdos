@@ -1,4 +1,8 @@
-import Erdos279.VariableHardPairingSchedule
+module
+
+public import Erdos279.VariableHardPairingSchedule
+
+@[expose] public section
 
 /-!
 # Recursive core for the scale-dependent hard schedule

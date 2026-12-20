@@ -1,5 +1,9 @@
-import Erdos279.LocalDensityInterval
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Erdos279.LocalDensityInterval
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 /-!
 # Propagation of a summatory error through Möbius inversion

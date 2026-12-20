@@ -1,5 +1,9 @@
-import Erdos279.DynamicCutoffReadiness
-import Erdos279.UniformHardSieve
+module
+
+public import Erdos279.DynamicCutoffReadiness
+public import Erdos279.UniformHardSieve
+
+@[expose] public section
 
 /-!
 # Geometry of the dynamic old-prime cutoff

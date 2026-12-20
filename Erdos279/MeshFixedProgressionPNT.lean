@@ -1,4 +1,8 @@
-import Erdos279.NthLogRatioInversion
+module
+
+public import Erdos279.NthLogRatioInversion
+
+@[expose] public section
 
 /-!
 # Fixed-progression PNT inputs for one density mesh

@@ -1,4 +1,8 @@
-import Erdos279.AsymptoticPrimeMatching
+module
+
+public import Erdos279.AsymptoticPrimeMatching
+
+@[expose] public section
 
 /-!
 # Completion of the isolated-prime-target construction

@@ -36,33 +36,51 @@ proves that the two encodings are logically equivalent, and
 `Erdos279.deepMindErdos279Affirmative` proves the DeepMind proposition
 unconditionally.
 
+## Palomar comparison
+
+This branch ports the [original Lean development](https://github.com/WanfangChen/Erdos/tree/585b714d5146fc12926dbff54bc0afd765452481)
+to Lean 4.37.1. The theorem in `Challenge.lean` uses only Mathlib's natural
+prime predicate and elementary arithmetic. The independent `Solution.lean`
+proves the identical declaration from `Erdos279.deepMindErdos279Affirmative`.
+The deliberate hole in the challenge is isolated from the solution.
+
+For a fixed k, choose one residue per prime before choosing the integer n.
+The threshold is common to the whole assignment. The construction keeps a
+large prime in reserve to cover one class and uses a multiplicative semigroup
+to organize the remaining targets. At each stage the sieve bounds the number
+of targets that still need a prime. Estimates in fixed arithmetic progressions
+supply sufficiently many fresh primes. The updates preserve earlier coverage,
+and each prime's assignment stabilizes. The limiting assignment covers a tail.
+
+The paper credits OpenAI's GPT-5.6-sol with generating the mathematical proof.
+See `formalization.yaml` for the scope, provenance, and review history.
+
 ## Verification
 
-- Lean toolchain: `v4.27.0-rc1`
-- libraries: locked remote revisions of Mathlib and LeanArchitect
-- `sorry` / `admit` / `sorryAx`: none
-- custom `axiom` / `opaque` / `unsafe`: none
-- final trusted dependencies reported by `#print axioms`:
+- Lean toolchain: `v4.37.1`
+- libraries: Mathlib and its pinned dependencies
+- permitted dependencies for the solution:
   `propext`, `Classical.choice`, and `Quot.sound`
 
 Those three are standard Lean logical principles, not assumptions introduced
 by this project.
 
-Run the complete check on Windows:
+Run the build and axiom audit on Windows:
 
 ```powershell
 ./verify.ps1
 ```
 
-Or run the two checks separately:
+Run the individual checks on Linux with Comparator's system dependencies installed.
 
 ```text
 lake build
 lake env lean Erdos279/Audit.lean
+lake comparator --config comparator.json
 ```
 
 The repository deliberately excludes `.lake/`. Lake reconstructs that
-dependency and build cache from the committed `lakefile.lean`,
+dependency and build cache from the committed `lakefile.toml`,
 `lake-manifest.json`, and `lean-toolchain`.
 
 GitHub Actions runs the build, replay-checks the compiled environment with
@@ -80,7 +98,7 @@ The formalization includes:
 - the controller semigroup, hub class, causal updates, stabilization, and
   completion of all target classes;
 - fixed arithmetic-progression PNT, derived in Lean from Mathlib's
-  weighted PNT;
+  Wiener–Ikehara theorem and Dirichlet L-series results;
 - reciprocal divergence and density meshes for controller primes;
 - an imported-and-audited Mathlib Selberg upper sieve;
 - a translated-interval Selberg bound with explicit remainder control;

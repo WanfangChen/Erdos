@@ -1,4 +1,8 @@
-import Erdos279.ControllerAnnulus
+module
+
+public import Erdos279.ControllerAnnulus
+
+@[expose] public section
 
 /-!
 # Concrete finite hard-stage pairings

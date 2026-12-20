@@ -1,6 +1,10 @@
-import Erdos279.ArithmeticProgressionWeightedPNT
-import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
-import Mathlib.NumberTheory.PrimeCounting
+module
+
+public import Erdos279.ArithmeticProgressionWeightedPNT
+public import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
+public import Mathlib.NumberTheory.PrimeCounting
+
+@[expose] public section
 
 /-!
 # Removing prime powers in a fixed arithmetic progression
@@ -121,7 +125,7 @@ theorem progressionTheta_isEquivalent
         atTop
         (nhds (1 / (Nat.totient q : Real))) := by
     have hW := weightedProgressionPNT hq ha
-    simpa only [one_div, cumsum, ← Nat.Iio_eq_range,
+    simpa only [one_div, ← Nat.Iio_eq_range,
       ArithmeticFunction.vonMangoldt.residueClass,
       Set.indicator_apply, Set.mem_setOf_eq,
       ZMod.natCast_eq_natCast_iff'] using hW

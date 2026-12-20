@@ -1,5 +1,9 @@
-import Erdos279.DynamicScaleGeometry
-import Erdos279.ScaleTail
+module
+
+public import Erdos279.DynamicScaleGeometry
+public import Erdos279.ScaleTail
+
+@[expose] public section
 
 /-!
 # Analytic data for the dynamic hard schedule

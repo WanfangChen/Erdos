@@ -1,28 +1,32 @@
-import Erdos279.BasicLemmas
-import Erdos279.FiniteCSP
-import Erdos279.Compactness
-import Erdos279.Shifted
-import Erdos279.Completion
-import Erdos279.Semigroup
-import Erdos279.CausalBackup
-import Erdos279.ControllerValidity
-import Erdos279.BaseCoverage
-import Erdos279.Factorization
-import Erdos279.CausalUpdate
-import Erdos279.SmoothHard
-import Erdos279.ElementaryCompletion
-import Erdos279.PrimeExistence
-import Erdos279.ConstructionCore
-import Erdos279.BatchCausalUpdates
-import Erdos279.Stabilization
-import Erdos279.StagedConstruction
-import Erdos279.ConstructionPartition
-import Erdos279.PrimeTargetMatching
-import Erdos279.HardReservoirStage
-import Erdos279.ArithmeticProgressionWeightedPNT
-import Erdos279.AllFixedProgressionPNT
-import Erdos279.DirectUniformHardReduction
-import Erdos279.DeepMindBridge
+module
+
+public import Erdos279.BasicLemmas
+public import Erdos279.FiniteCSP
+public import Erdos279.Compactness
+public import Erdos279.Shifted
+public import Erdos279.Completion
+public import Erdos279.Semigroup
+public import Erdos279.CausalBackup
+public import Erdos279.ControllerValidity
+public import Erdos279.BaseCoverage
+public import Erdos279.Factorization
+public import Erdos279.CausalUpdate
+public import Erdos279.SmoothHard
+public import Erdos279.ElementaryCompletion
+public import Erdos279.PrimeExistence
+public import Erdos279.ConstructionCore
+public import Erdos279.BatchCausalUpdates
+public import Erdos279.Stabilization
+public import Erdos279.StagedConstruction
+public import Erdos279.ConstructionPartition
+public import Erdos279.PrimeTargetMatching
+public import Erdos279.HardReservoirStage
+public import Erdos279.ArithmeticProgressionWeightedPNT
+public import Erdos279.AllFixedProgressionPNT
+public import Erdos279.DirectUniformHardReduction
+public import Erdos279.DeepMindBridge
+
+@[expose] public section
 
 /-!
 Run this file to inspect the trusted dependencies of the principal proved

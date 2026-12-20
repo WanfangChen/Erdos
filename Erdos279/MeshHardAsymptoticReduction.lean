@@ -1,4 +1,8 @@
-import Erdos279.PrimeCountingIntervals
+module
+
+public import Erdos279.PrimeCountingIntervals
+
+@[expose] public section
 
 /-!
 # Final mesh reduction to the deterministic hard-survivor bound

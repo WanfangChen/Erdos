@@ -1,5 +1,9 @@
-import Erdos279.UniformHardSieve
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import Erdos279.UniformHardSieve
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-!
 # Aggregating uniform main-layer bounds

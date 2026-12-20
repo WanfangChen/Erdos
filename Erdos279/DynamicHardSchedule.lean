@@ -1,4 +1,8 @@
-import Erdos279.DynamicHardScheduleCore
+module
+
+public import Erdos279.DynamicHardScheduleCore
+
+@[expose] public section
 
 /-!
 # Globalization of the recursive hard schedule

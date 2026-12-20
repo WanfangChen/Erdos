@@ -1,7 +1,11 @@
-import Erdos279.CountingToReciprocalDivergence
-import Erdos279.ControllerReciprocalDensity
-import Erdos279.ControllerPrimeExistence
-import Erdos279.FixedProgressionPNT
+module
+
+public import Erdos279.CountingToReciprocalDivergence
+public import Erdos279.ControllerReciprocalDensity
+public import Erdos279.ControllerPrimeExistence
+public import Erdos279.FixedProgressionPNT
+
+@[expose] public section
 
 /-!
 # Controller reciprocal divergence from fixed-progression PNT

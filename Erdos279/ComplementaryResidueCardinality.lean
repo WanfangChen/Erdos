@@ -1,4 +1,8 @@
-import Erdos279.ComplementaryProgressionPNT
+module
+
+public import Erdos279.ComplementaryProgressionPNT
+
+@[expose] public section
 
 /-!
 # Cardinality of complementary reduced residue classes

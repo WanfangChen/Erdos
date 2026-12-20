@@ -1,4 +1,8 @@
-import Erdos279.ComplementaryResidueCardinality
+module
+
+public import Erdos279.ComplementaryResidueCardinality
+
+@[expose] public section
 
 /-!
 # From count-form PNT to nth-prime asymptotics

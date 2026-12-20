@@ -1,6 +1,10 @@
-import Erdos279.ControllerReciprocalDensity
-import Erdos279.SieveArithmetic
-import Mathlib.Data.Nat.Totient
+module
+
+public import Erdos279.ControllerReciprocalDensity
+public import Erdos279.SieveArithmetic
+public import Mathlib.Data.Nat.Totient
+
+@[expose] public section
 
 /-!
 # The density window and its auxiliary-prime mesh

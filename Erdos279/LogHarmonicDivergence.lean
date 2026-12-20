@@ -1,4 +1,8 @@
-import Mathlib.Analysis.PSeries
+module
+
+public import Mathlib.Analysis.PSeries
+
+@[expose] public section
 
 /-!
 # Divergence of the logarithmic harmonic series

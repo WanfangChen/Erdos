@@ -1,4 +1,8 @@
-import Erdos279.OldPrimeCoverage
+module
+
+public import Erdos279.OldPrimeCoverage
+
+@[expose] public section
 
 /-!
 # Covering the complete hard-target tail

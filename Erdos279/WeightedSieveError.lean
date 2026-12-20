@@ -1,4 +1,8 @@
-import Erdos279.BetaSieveApplication
+module
+
+public import Erdos279.BetaSieveApplication
+
+@[expose] public section
 
 /-!
 # Weighted main-term and discrepancy decomposition

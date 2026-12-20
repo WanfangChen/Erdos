@@ -1,4 +1,8 @@
-import Erdos279.TranslatedProgressions
+module
+
+public import Erdos279.TranslatedProgressions
+
+@[expose] public section
 
 /-!
 # Translation of old prime residue classes

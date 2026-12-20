@@ -1,5 +1,9 @@
-import Erdos279.DynamicScheduledPaperConstruction
-import Erdos279.FixedPNTHardReduction
+module
+
+public import Erdos279.DynamicScheduledPaperConstruction
+public import Erdos279.FixedPNTHardReduction
+
+@[expose] public section
 
 /-!
 # Corrected integral reduction using the uniform hard sieve

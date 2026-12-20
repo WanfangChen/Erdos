@@ -1,7 +1,11 @@
-import Erdos279.DualResidueSieve
-import Erdos279.UniformMainLayerAggregation
-import Erdos279.DynamicScaleGeometry
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Erdos279.DualResidueSieve
+public import Erdos279.UniformMainLayerAggregation
+public import Erdos279.DynamicScaleGeometry
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-!
 # Uniform asymptotics for the two-shift sieve

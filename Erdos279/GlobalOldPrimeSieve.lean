@@ -1,5 +1,9 @@
-import Erdos279.HardLayerCounting
-import Erdos279.SieveCRT
+module
+
+public import Erdos279.HardLayerCounting
+public import Erdos279.SieveCRT
+
+@[expose] public section
 
 /-!
 # The old-prime sieve summed over every hard layer

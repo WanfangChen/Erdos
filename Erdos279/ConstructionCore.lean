@@ -1,4 +1,8 @@
-import Erdos279.ElementaryCompletion
+module
+
+public import Erdos279.ElementaryCompletion
+
+@[expose] public section
 
 /-!
 # Exact remaining construction interface

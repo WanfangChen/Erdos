@@ -1,4 +1,8 @@
-import Erdos279.AnalyticConstants
+module
+
+public import Erdos279.AnalyticConstants
+
+@[expose] public section
 
 /-!
 # Arithmetic hypotheses for the controller indicator

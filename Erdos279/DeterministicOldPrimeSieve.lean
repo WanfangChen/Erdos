@@ -1,4 +1,8 @@
-import Erdos279.UpperSieveCombinatorics
+module
+
+public import Erdos279.UpperSieveCombinatorics
+
+@[expose] public section
 
 /-!
 # The finite deterministic old-prime sieve

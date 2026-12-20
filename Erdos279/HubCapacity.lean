@@ -1,5 +1,9 @@
-import Erdos279.GammaStrictConvex
-import Mathlib.NumberTheory.PrimesCongruentOne
+module
+
+public import Erdos279.GammaStrictConvex
+public import Mathlib.NumberTheory.PrimesCongruentOne
+
+@[expose] public section
 
 /-!
 # Choosing a hub prime with strict controller capacity

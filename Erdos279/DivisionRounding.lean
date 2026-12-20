@@ -1,5 +1,9 @@
-import Erdos279.MobiusTotient
-import Mathlib.Data.Nat.Cast.Order.Field
+module
+
+public import Erdos279.MobiusTotient
+public import Mathlib.Data.Nat.Cast.Order.Field
+
+@[expose] public section
 
 /-!
 # Natural-division rounding in divisor main terms

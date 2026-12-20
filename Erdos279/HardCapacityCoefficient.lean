@@ -1,4 +1,8 @@
-import Erdos279.MeshHardAsymptoticReduction
+module
+
+public import Erdos279.MeshHardAsymptoticReduction
+
+@[expose] public section
 
 /-!
 # Hard-survivor and controller capacity coefficients

@@ -1,6 +1,10 @@
-import Erdos279.AnalyticConstants
-import Mathlib.NumberTheory.Harmonic.GammaDeriv
-import Mathlib.Analysis.Convex.Deriv
+module
+
+public import Erdos279.AnalyticConstants
+public import Mathlib.NumberTheory.Harmonic.GammaDeriv
+public import Mathlib.Analysis.Convex.Deriv
+
+@[expose] public section
 
 /-!
 # Strict convexity of `log Γ` and the paper's Gamma constant

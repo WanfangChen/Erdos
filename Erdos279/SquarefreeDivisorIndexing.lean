@@ -1,5 +1,9 @@
-import Erdos279.SieveArithmetic
-import Mathlib.NumberTheory.ArithmeticFunction.Misc
+module
+
+public import Erdos279.SieveArithmetic
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
+
+@[expose] public section
 
 /-!
 # Divisors of a squarefree product as subsets of its primes

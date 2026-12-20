@@ -1,113 +1,115 @@
-import Erdos279.Definitions
-import Erdos279.MathlibPrelude
-import Erdos279.AnalyticDefinitions
-import Erdos279.LocalDensity
-import Erdos279.LocalDensityInterval
-import Erdos279.LocalDensityError
-import Erdos279.TranslatedProgressions
-import Erdos279.TranslatedPrimeClasses
-import Erdos279.UpperSieveCombinatorics
-import Erdos279.DeterministicOldPrimeSieve
-import Erdos279.SieveCRT
-import Erdos279.SieveModulus
-import Erdos279.SieveArithmetic
-import Erdos279.MobiusTotient
-import Erdos279.SquarefreeDivisorIndexing
-import Erdos279.BetaSieveBridge
-import Erdos279.BetaSieveApplication
-import Erdos279.WeightedSieveError
-import Erdos279.DivisorEulerSums
-import Erdos279.MobiusSquarefreeErrors
-import Erdos279.DivisionRounding
-import Erdos279.MobiusMainTerm
-import Erdos279.LocalDensityMain
-import Erdos279.AnalyticConstants
-import Erdos279.GammaStrictConvex
-import Erdos279.HubCapacity
-import Erdos279.ControllerReciprocalDensity
-import Erdos279.DensityMesh
-import Erdos279.PeriodicPrimePool
-import Erdos279.AsymptoticPrimeMatching
-import Erdos279.PrimeTargetConstruction
-import Erdos279.PeriodicHTSLayout
-import Erdos279.ControllerAnnulus
-import Erdos279.HardStagePairing
-import Erdos279.HardPairingSchedule
-import Erdos279.OldPrimeCoverage
-import Erdos279.HardTargetScheduleCoverage
-import Erdos279.ScheduledPaperConstruction
-import Erdos279.ScaleTail
-import Erdos279.DensityRatioWindow
-import Erdos279.MeshScheduledConstruction
-import Erdos279.PrimeSetEnumeration
-import Erdos279.NthPrimeAsymptotic
-import Erdos279.PrimePoolInfinitude
-import Erdos279.PrimeCountingAsymptotic
-import Erdos279.FixedProgressionPNT
-import Erdos279.ComplementaryProgressionPNT
-import Erdos279.ComplementaryResidueCardinality
-import Erdos279.CountingToImplicitNth
-import Erdos279.NthLogRatioInversion
-import Erdos279.MeshFixedProgressionPNT
-import Erdos279.GeometricHardSchedule
-import Erdos279.ControllerReservoirPNT
-import Erdos279.PrimeCountingScaleLinear
-import Erdos279.PrimeCountingIntervals
-import Erdos279.MeshHardAsymptoticReduction
-import Erdos279.HardCapacityCoefficient
-import Erdos279.IntegralStageRatio
-import Erdos279.IntegralHardReduction
-import Erdos279.LogHarmonicDivergence
-import Erdos279.CountingToReciprocalDivergence
-import Erdos279.ControllerDivergenceFromPNT
-import Erdos279.FixedPNTHardReduction
-import Erdos279.MainLayerHardReduction
-import Erdos279.UniformHardSieve
-import Erdos279.UniformMainLayerAggregation
-import Erdos279.ArithmeticProgressionWeightedPNT
-import Erdos279.ArithmeticProgressionChebyshevPNT
-import Erdos279.ArithmeticProgressionPrimeCountingPNT
-import Erdos279.AllFixedProgressionPNT
-import Erdos279.VariableHardPairingSchedule
-import Erdos279.DynamicHardScheduleCore
-import Erdos279.DynamicHardSchedule
-import Erdos279.DynamicCutoffReadiness
-import Erdos279.DynamicScaleGeometry
-import Erdos279.DynamicHardScheduleData
-import Erdos279.UniformGeometricHardSchedule
-import Erdos279.DynamicScheduledPaperConstruction
-import Erdos279.UniformIntegralHardReduction
-import Erdos279.DirectUniformHardReduction
-import Erdos279.SlowVariation
-import Erdos279.SlowVariationDivisorSum
-import Erdos279.ControllerIndicatorProperties
-import Erdos279.MertensProducts
-import Erdos279.ControllerPrimeExistence
-import Erdos279.HardLayerDecomposition
-import Erdos279.HardLayerCounting
-import Erdos279.GlobalOldPrimeSieve
-import Erdos279.HardLayerTail
-import Erdos279.HardLayerTruncation
-import Erdos279.HardTailAsymptotic
-import Erdos279.BasicLemmas
-import Erdos279.FiniteCSP
-import Erdos279.Compactness
-import Erdos279.Shifted
-import Erdos279.Completion
-import Erdos279.Semigroup
-import Erdos279.CausalBackup
-import Erdos279.ControllerValidity
-import Erdos279.BaseCoverage
-import Erdos279.Factorization
-import Erdos279.CausalUpdate
-import Erdos279.SmoothHard
-import Erdos279.ElementaryCompletion
-import Erdos279.PrimeExistence
-import Erdos279.ConstructionCore
-import Erdos279.BatchCausalUpdates
-import Erdos279.Stabilization
-import Erdos279.StagedConstruction
-import Erdos279.ConstructionPartition
-import Erdos279.PrimeTargetMatching
-import Erdos279.HardReservoirStage
-import Erdos279.DeepMindBridge
+module
+
+public import Erdos279.Definitions
+public import Erdos279.MathlibPrelude
+public import Erdos279.AnalyticDefinitions
+public import Erdos279.LocalDensity
+public import Erdos279.LocalDensityInterval
+public import Erdos279.LocalDensityError
+public import Erdos279.TranslatedProgressions
+public import Erdos279.TranslatedPrimeClasses
+public import Erdos279.UpperSieveCombinatorics
+public import Erdos279.DeterministicOldPrimeSieve
+public import Erdos279.SieveCRT
+public import Erdos279.SieveModulus
+public import Erdos279.SieveArithmetic
+public import Erdos279.MobiusTotient
+public import Erdos279.SquarefreeDivisorIndexing
+public import Erdos279.BetaSieveBridge
+public import Erdos279.BetaSieveApplication
+public import Erdos279.WeightedSieveError
+public import Erdos279.DivisorEulerSums
+public import Erdos279.MobiusSquarefreeErrors
+public import Erdos279.DivisionRounding
+public import Erdos279.MobiusMainTerm
+public import Erdos279.LocalDensityMain
+public import Erdos279.AnalyticConstants
+public import Erdos279.GammaStrictConvex
+public import Erdos279.HubCapacity
+public import Erdos279.ControllerReciprocalDensity
+public import Erdos279.DensityMesh
+public import Erdos279.PeriodicPrimePool
+public import Erdos279.AsymptoticPrimeMatching
+public import Erdos279.PrimeTargetConstruction
+public import Erdos279.PeriodicHTSLayout
+public import Erdos279.ControllerAnnulus
+public import Erdos279.HardStagePairing
+public import Erdos279.HardPairingSchedule
+public import Erdos279.OldPrimeCoverage
+public import Erdos279.HardTargetScheduleCoverage
+public import Erdos279.ScheduledPaperConstruction
+public import Erdos279.ScaleTail
+public import Erdos279.DensityRatioWindow
+public import Erdos279.MeshScheduledConstruction
+public import Erdos279.PrimeSetEnumeration
+public import Erdos279.NthPrimeAsymptotic
+public import Erdos279.PrimePoolInfinitude
+public import Erdos279.PrimeCountingAsymptotic
+public import Erdos279.FixedProgressionPNT
+public import Erdos279.ComplementaryProgressionPNT
+public import Erdos279.ComplementaryResidueCardinality
+public import Erdos279.CountingToImplicitNth
+public import Erdos279.NthLogRatioInversion
+public import Erdos279.MeshFixedProgressionPNT
+public import Erdos279.GeometricHardSchedule
+public import Erdos279.ControllerReservoirPNT
+public import Erdos279.PrimeCountingScaleLinear
+public import Erdos279.PrimeCountingIntervals
+public import Erdos279.MeshHardAsymptoticReduction
+public import Erdos279.HardCapacityCoefficient
+public import Erdos279.IntegralStageRatio
+public import Erdos279.IntegralHardReduction
+public import Erdos279.LogHarmonicDivergence
+public import Erdos279.CountingToReciprocalDivergence
+public import Erdos279.ControllerDivergenceFromPNT
+public import Erdos279.FixedPNTHardReduction
+public import Erdos279.MainLayerHardReduction
+public import Erdos279.UniformHardSieve
+public import Erdos279.UniformMainLayerAggregation
+public import Erdos279.ArithmeticProgressionWeightedPNT
+public import Erdos279.ArithmeticProgressionChebyshevPNT
+public import Erdos279.ArithmeticProgressionPrimeCountingPNT
+public import Erdos279.AllFixedProgressionPNT
+public import Erdos279.VariableHardPairingSchedule
+public import Erdos279.DynamicHardScheduleCore
+public import Erdos279.DynamicHardSchedule
+public import Erdos279.DynamicCutoffReadiness
+public import Erdos279.DynamicScaleGeometry
+public import Erdos279.DynamicHardScheduleData
+public import Erdos279.UniformGeometricHardSchedule
+public import Erdos279.DynamicScheduledPaperConstruction
+public import Erdos279.UniformIntegralHardReduction
+public import Erdos279.DirectUniformHardReduction
+public import Erdos279.SlowVariation
+public import Erdos279.SlowVariationDivisorSum
+public import Erdos279.ControllerIndicatorProperties
+public import Erdos279.MertensProducts
+public import Erdos279.ControllerPrimeExistence
+public import Erdos279.HardLayerDecomposition
+public import Erdos279.HardLayerCounting
+public import Erdos279.GlobalOldPrimeSieve
+public import Erdos279.HardLayerTail
+public import Erdos279.HardLayerTruncation
+public import Erdos279.HardTailAsymptotic
+public import Erdos279.BasicLemmas
+public import Erdos279.FiniteCSP
+public import Erdos279.Compactness
+public import Erdos279.Shifted
+public import Erdos279.Completion
+public import Erdos279.Semigroup
+public import Erdos279.CausalBackup
+public import Erdos279.ControllerValidity
+public import Erdos279.BaseCoverage
+public import Erdos279.Factorization
+public import Erdos279.CausalUpdate
+public import Erdos279.SmoothHard
+public import Erdos279.ElementaryCompletion
+public import Erdos279.PrimeExistence
+public import Erdos279.ConstructionCore
+public import Erdos279.BatchCausalUpdates
+public import Erdos279.Stabilization
+public import Erdos279.StagedConstruction
+public import Erdos279.ConstructionPartition
+public import Erdos279.PrimeTargetMatching
+public import Erdos279.HardReservoirStage
+public import Erdos279.DeepMindBridge

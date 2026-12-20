@@ -1,5 +1,9 @@
-import Erdos279.UniformGeometricHardSchedule
-import Erdos279.ConstructionCore
+module
+
+public import Erdos279.UniformGeometricHardSchedule
+public import Erdos279.ConstructionCore
+
+@[expose] public section
 
 /-!
 # Combining the prime schedule with the dynamic hard schedule

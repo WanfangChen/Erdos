@@ -1,6 +1,10 @@
-import Erdos279.HubCapacity
-import Erdos279.MertensProducts
-import Mathlib.Topology.Algebra.InfiniteSum.Real
+module
+
+public import Erdos279.HubCapacity
+public import Erdos279.MertensProducts
+public import Mathlib.Topology.Algebra.InfiniteSum.Real
+
+@[expose] public section
 
 /-!
 # Reciprocal divergence and the finite exceptional-prime density

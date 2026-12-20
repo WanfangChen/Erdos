@@ -1,4 +1,8 @@
-import Erdos279.GeometricHardSchedule
+module
+
+public import Erdos279.GeometricHardSchedule
+
+@[expose] public section
 
 /-!
 # Count-form PNT for the controller reservoir

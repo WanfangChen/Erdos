@@ -1,5 +1,9 @@
-import Erdos279.ControllerIndicatorProperties
-import Erdos279.DeterministicOldPrimeSieve
+module
+
+public import Erdos279.ControllerIndicatorProperties
+public import Erdos279.DeterministicOldPrimeSieve
+
+@[expose] public section
 
 /-!
 # Finite Mertens products and exact cancellation of `K_h`

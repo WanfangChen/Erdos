@@ -1,6 +1,10 @@
-import Erdos279.HardLayerTruncation
-import Erdos279.PrimeCountingAsymptotic
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import Erdos279.HardLayerTruncation
+public import Erdos279.PrimeCountingAsymptotic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
 
 /-!
 # Negligibility of the high-exponent hard tail

@@ -1,4 +1,8 @@
-import Erdos279.ControllerValidity
+module
+
+public import Erdos279.ControllerValidity
+
+@[expose] public section
 
 /-!
 # Permanent base-class witnesses

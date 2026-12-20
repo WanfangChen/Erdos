@@ -1,5 +1,9 @@
-import Erdos279.ArithmeticProgressionPrimeCountingPNT
-import Erdos279.FixedPNTHardReduction
+module
+
+public import Erdos279.ArithmeticProgressionPrimeCountingPNT
+public import Erdos279.FixedPNTHardReduction
+
+@[expose] public section
 
 /-!
 # Unconditional fixed-modulus prime number theorem

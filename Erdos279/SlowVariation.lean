@@ -1,5 +1,9 @@
-import Erdos279.AnalyticConstants
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Erdos279.AnalyticConstants
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+@[expose] public section
 
 /-!
 # Explicit slow variation of the logarithmic Selberg factor

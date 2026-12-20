@@ -1,5 +1,9 @@
-import Erdos279.LogHarmonicDivergence
-import Erdos279.NthLogRatioInversion
+module
+
+public import Erdos279.LogHarmonicDivergence
+public import Erdos279.NthLogRatioInversion
+
+@[expose] public section
 
 /-!
 # Positive prime-counting density forces reciprocal divergence

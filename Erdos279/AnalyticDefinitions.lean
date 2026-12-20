@@ -1,5 +1,9 @@
-import Erdos279.MathlibPrelude
-import Erdos279.SmoothHard
+module
+
+public import Erdos279.MathlibPrelude
+public import Erdos279.SmoothHard
+
+@[expose] public section
 
 /-!
 # Arithmetic objects for the deterministic old-prime sieve

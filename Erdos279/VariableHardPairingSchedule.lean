@@ -1,4 +1,8 @@
-import Erdos279.OldPrimeCoverage
+module
+
+public import Erdos279.OldPrimeCoverage
+
+@[expose] public section
 
 /-!
 # Hard pairing schedules with a scale-dependent old-prime cutoff

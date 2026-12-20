@@ -1,5 +1,9 @@
-import Erdos279.SlowVariation
-import Erdos279.MobiusSquarefreeErrors
+module
+
+public import Erdos279.SlowVariation
+public import Erdos279.MobiusSquarefreeErrors
+
+@[expose] public section
 
 /-!
 # Summing slow variation over squarefree divisors

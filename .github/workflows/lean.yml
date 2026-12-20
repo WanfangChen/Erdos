@@ -26,7 +26,7 @@ jobs:
           set -euo pipefail
           if grep -RInE --include='*.lean' \
             '(^|[^[:alnum:]_])(sorry|admit|sorryAx)([^[:alnum:]_]|$)' \
-            Erdos279 Erdos279.lean; then
+            Erdos279 Erdos279.lean Solution.lean; then
             echo "::error::Found an unfinished proof placeholder"
             exit 1
           fi
@@ -43,3 +43,16 @@ jobs:
           grep -Fq \
             "'Erdos279.globalAffirmative' depends on axioms: [propext, Classical.choice, Quot.sound]" \
             audit.log
+
+  palomar-preflight:
+    needs: verify
+    if: github.event_name == 'push' && github.repository == 'WanfangChen/Erdos' && github.ref == 'refs/heads/agent/palomar-erdos-279'
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: c18d9ea8e9c24a9e334bc0e6c0900b241162ea92
+      request_id: erdos279port
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

@@ -1,5 +1,9 @@
-import Erdos279.HardLayerTail
-import Mathlib.Data.Nat.Log
+module
+
+public import Erdos279.HardLayerTail
+public import Mathlib.Data.Nat.Log
+
+@[expose] public section
 
 /-!
 # Logarithmic truncation of the hard layers

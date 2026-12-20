@@ -1,4 +1,8 @@
-import Erdos279.DensityRatioWindow
+module
+
+public import Erdos279.DensityRatioWindow
+
+@[expose] public section
 
 /-!
 # From density-mesh analytic data to the scheduled construction

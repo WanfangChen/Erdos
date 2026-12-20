@@ -1,6 +1,10 @@
-import Erdos279.MertensProducts
-import Erdos279.SieveCRT
-import Erdos279.ShiftedIntervalSelberg
+module
+
+public import Erdos279.MertensProducts
+public import Erdos279.SieveCRT
+public import Erdos279.ShiftedIntervalSelberg
+
+@[expose] public section
 
 /-!
 # A two-shift ordinary sieve for controller-semigroup layers

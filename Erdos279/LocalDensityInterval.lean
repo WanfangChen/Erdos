@@ -1,4 +1,8 @@
-import Erdos279.LocalDensity
+module
+
+public import Erdos279.LocalDensity
+
+@[expose] public section
 
 /-!
 # Interval form of the exact local-density identity

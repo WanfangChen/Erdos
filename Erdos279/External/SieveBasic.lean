@@ -5,8 +5,12 @@ Author: Arend Mellendijk
 
 ! This file was ported from Lean 3 source module sieve
 -/
-import Mathlib.NumberTheory.SelbergSieve
-import Erdos279.External.SieveAuxResults
+module
+
+public import Mathlib.NumberTheory.SelbergSieve
+public import Erdos279.External.SieveAuxResults
+
+@[expose] public section
 
 noncomputable section
 

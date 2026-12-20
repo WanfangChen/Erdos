@@ -1,5 +1,9 @@
-import Erdos279.SquarefreeDivisorIndexing
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Erdos279.SquarefreeDivisorIndexing
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+@[expose] public section
 
 /-!
 # Euler-product identities for squarefree divisor sums

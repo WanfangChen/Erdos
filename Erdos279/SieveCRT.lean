@@ -1,4 +1,8 @@
-import Erdos279.DeterministicOldPrimeSieve
+module
+
+public import Erdos279.DeterministicOldPrimeSieve
+
+@[expose] public section
 
 /-!
 # CRT compression of sieve fibres

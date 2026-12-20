@@ -1,5 +1,9 @@
-import Erdos279.HardTailAsymptotic
-import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
+module
+
+public import Erdos279.HardTailAsymptotic
+public import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
+
+@[expose] public section
 
 /-!
 # The correctly uniform deterministic hard sieve

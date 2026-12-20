@@ -1,5 +1,9 @@
-import Erdos279.ConstructionCore
-import Erdos279.Stabilization
+module
+
+public import Erdos279.ConstructionCore
+public import Erdos279.Stabilization
+
+@[expose] public section
 
 /-!
 # Staged construction interface

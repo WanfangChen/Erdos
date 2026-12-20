@@ -1,4 +1,8 @@
-import Erdos279.ScheduledPaperConstruction
+module
+
+public import Erdos279.ScheduledPaperConstruction
+
+@[expose] public section
 
 /-!
 # Adjacent scale intervals cover a tail

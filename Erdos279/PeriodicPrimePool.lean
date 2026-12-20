@@ -1,5 +1,9 @@
-import Erdos279.DensityMesh
-import Mathlib.Data.Nat.ChineseRemainder
+module
+
+public import Erdos279.DensityMesh
+public import Mathlib.Data.Nat.ChineseRemainder
+
+@[expose] public section
 
 /-!
 # The periodic prime pool

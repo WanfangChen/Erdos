@@ -14,10 +14,14 @@ Erdos279.globalAffirmative : Erdos279.GlobalAffirmative
 ∀ k : Nat, 3 ≤ k → ∃ r : ResidueAssignment, CoversTail k r
 ```
 
-也就是说：对每个 `k ≥ 3`，可以为每个素数选择一个非零约束下所需的
-规范剩余类，使所有充分大的整数都获得商至少为 `k` 的覆盖。
+对每个 `k ≥ 3`，可以为每个素数选择一个规范剩余类（允许为零），
+使所有充分大的整数都获得商至少为 `k` 的覆盖。
 
-## 已执行的检查
+## 原版本的检查记录
+
+以下记录对应提交 `585b714d5146fc12926dbff54bc0afd765452481`。
+当前分支使用 Lean 4.37.1。请用当前提交的构建和 Comparator 结果核实迁移后的证明。
+`Challenge.lean` 中保留一个供比较的题面占位符，`Solution.lean` 直接引用已证明的定理。
 
 - Lean 工具链：`v4.27.0-rc1`
 - 完整构建：`lake build`

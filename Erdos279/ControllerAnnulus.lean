@@ -1,6 +1,10 @@
-import Erdos279.PeriodicHTSLayout
-import Erdos279.HardReservoirStage
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import Erdos279.PeriodicHTSLayout
+public import Erdos279.HardReservoirStage
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 /-!
 # Finite controller annuli

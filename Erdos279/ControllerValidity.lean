@@ -1,4 +1,8 @@
-import Erdos279.CausalBackup
+module
+
+public import Erdos279.CausalBackup
+
+@[expose] public section
 
 /-!
 # Controller validity

@@ -1,4 +1,8 @@
-import Erdos279.Definitions
+module
+
+public import Erdos279.Definitions
+
+@[expose] public section
 
 /-!
 # Elementary logic and arithmetic for Erdős Problem 279

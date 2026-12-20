@@ -1,6 +1,10 @@
-import Erdos279.DualSieveAsymptotic
-import Erdos279.AllFixedProgressionPNT
-import Erdos279.UniformIntegralHardReduction
+module
+
+public import Erdos279.DualSieveAsymptotic
+public import Erdos279.AllFixedProgressionPNT
+public import Erdos279.UniformIntegralHardReduction
+
+@[expose] public section
 
 /-!
 # Unconditional direct hard-stage reduction

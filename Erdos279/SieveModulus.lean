@@ -1,4 +1,8 @@
-import Erdos279.SieveCRT
+module
+
+public import Erdos279.SieveCRT
+
+@[expose] public section
 
 /-!
 # Arithmetic properties of sieve moduli

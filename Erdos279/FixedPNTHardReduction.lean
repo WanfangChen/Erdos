@@ -1,5 +1,9 @@
-import Erdos279.ControllerDivergenceFromPNT
-import Erdos279.IntegralHardReduction
+module
+
+public import Erdos279.ControllerDivergenceFromPNT
+public import Erdos279.IntegralHardReduction
+
+@[expose] public section
 
 /-!
 # Final reduction to fixed-progression PNT and the hard sieve bound

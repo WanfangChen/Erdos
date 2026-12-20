@@ -1,4 +1,8 @@
-import Erdos279.AnalyticDefinitions
+module
+
+public import Erdos279.AnalyticDefinitions
+
+@[expose] public section
 
 /-!
 # Exact finite identities behind the local-density calculation

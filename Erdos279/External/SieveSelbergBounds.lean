@@ -4,10 +4,15 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Author: Arend Mellendijk
 -/
 
-import Mathlib.NumberTheory.Primorial
-import Mathlib.Analysis.Asymptotics.Lemmas
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Erdos279.External.SieveSelberg
+module
+
+public import Mathlib.NumberTheory.Primorial
+public import Mathlib.Analysis.Asymptotics.Lemmas
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Erdos279.External.SieveSelberg
+
+@[expose] public section
+
 /-!
 # Bounds for the Selberg sieve
 This file proves a number of results to help bound `Sieve.selbergSum`
@@ -18,7 +23,6 @@ This file proves a number of results to help bound `Sieve.selbergSum`
 * `rem_sum_le_of_const`: If `R_d ≤ C` then the error term is at most `C * y * (1 + log y)^3`
 -/
 
-set_option lang.lemmaCmd true
 
 open scoped Nat ArithmeticFunction BigOperators Classical ArithmeticFunction.zeta
   ArithmeticFunction.omega
@@ -27,7 +31,7 @@ open BoundingSieve SelbergSieve
 noncomputable section
 namespace Sieve
 
-lemma prodDistinctPrimes_squarefree (s : Finset ℕ) (h : ∀ p ∈ s, p.Prime) :
+theorem prodDistinctPrimes_squarefree (s : Finset ℕ) (h : ∀ p ∈ s, p.Prime) :
     Squarefree (∏ p ∈ s, p) := by
   refine Iff.mpr Nat.squarefree_iff_prime_squarefree ?_
   intro p hp; by_contra h_dvd
@@ -44,7 +48,7 @@ lemma prodDistinctPrimes_squarefree (s : Finset ℕ) (h : ∀ p ∈ s, p.Prime) 
       exact hq.2
     rw [heq] at hps; exact hps hq.1
 
-lemma primorial_squarefree (n : ℕ) : Squarefree (primorial n) := by
+theorem primorial_squarefree (n : ℕ) : Squarefree (primorial n) := by
   apply prodDistinctPrimes_squarefree
   simp_rw [Finset.mem_filter];
   exact fun _ h => h.2
@@ -336,14 +340,14 @@ theorem prod_primes_dvd_of_dvd (P : ℕ) {s : Finset ℕ} (h : ∀ p ∈ s, p �
   simp_rw [Nat.prime_iff] at h'
   apply Finset.prod_primes_dvd _ h' h
 
-lemma sqrt_le_self (x : ℝ) (hx : 1 ≤ x) : Real.sqrt x ≤ x := by
+theorem sqrt_le_self (x : ℝ) (hx : 1 ≤ x) : Real.sqrt x ≤ x := by
   refine Iff.mpr Real.sqrt_le_iff ?_
   constructor
   · linarith
   refine le_self_pow₀ hx ?right.h
   norm_num
 
-lemma Nat.squarefree_dvd_pow (a b N : ℕ) (ha : Squarefree a) (hab : a ∣ b ^ N) : a ∣ b := by
+theorem Nat.squarefree_dvd_pow (a b N : ℕ) (ha : Squarefree a) (hab : a ∣ b ^ N) : a ∣ b := by
   by_cases hN : N=0
   · rw [hN, pow_zero, Nat.dvd_one] at hab
     rw [hab]; simp

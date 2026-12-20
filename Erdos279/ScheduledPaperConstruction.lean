@@ -1,5 +1,9 @@
-import Erdos279.HardTargetScheduleCoverage
-import Erdos279.ConstructionCore
+module
+
+public import Erdos279.HardTargetScheduleCoverage
+public import Erdos279.ConstructionCore
+
+@[expose] public section
 
 /-!
 # Combining the prime-target and hard-target schedules

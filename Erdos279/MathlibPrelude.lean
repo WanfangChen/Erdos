@@ -1,17 +1,22 @@
-import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
-import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
-import Mathlib.NumberTheory.ArithmeticFunction.Defs
-import Mathlib.NumberTheory.ArithmeticFunction.Misc
-import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
-import Mathlib.NumberTheory.ArithmeticFunction.Zeta
-import Mathlib.NumberTheory.LSeries.PrimesInAP
-import Mathlib.NumberTheory.PrimeCounting
-import Mathlib.NumberTheory.PrimesCongruentOne
-import Mathlib.NumberTheory.SelbergSieve
-import Mathlib.NumberTheory.SumPrimeReciprocals
+module
 
-import Erdos279.Definitions
+public import Mathlib.Analysis.Asymptotics.AsymptoticEquivalent
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.NumberTheory.ArithmeticFunction.Defs
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
+public import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+public import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+public import Mathlib.NumberTheory.LSeries.PrimesInAP
+public import Mathlib.NumberTheory.PrimeCounting
+public import Mathlib.NumberTheory.PrimesCongruentOne
+public import Mathlib.NumberTheory.SelbergSieve
+public import Mathlib.NumberTheory.SumPrimeReciprocals
+
+public import Erdos279.Definitions
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Mathlib bridge for the analytic formalization

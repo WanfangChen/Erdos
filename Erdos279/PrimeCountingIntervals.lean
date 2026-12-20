@@ -1,4 +1,8 @@
-import Erdos279.PrimeCountingScaleLinear
+module
+
+public import Erdos279.PrimeCountingScaleLinear
+
+@[expose] public section
 
 /-!
 # Fixed-ratio interval prime counts

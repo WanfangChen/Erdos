@@ -1,4 +1,8 @@
-import Erdos279.FiniteCSP
+module
+
+public import Erdos279.FiniteCSP
+
+@[expose] public section
 
 /-!
 # A pure-`Std` compactness proof

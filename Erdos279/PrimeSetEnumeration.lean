@@ -1,5 +1,9 @@
-import Erdos279.MeshScheduledConstruction
-import Mathlib.Data.Nat.Nth
+module
+
+public import Erdos279.MeshScheduledConstruction
+public import Mathlib.Data.Nat.Nth
+
+@[expose] public section
 
 /-!
 # Canonical enumeration of infinite prime predicates

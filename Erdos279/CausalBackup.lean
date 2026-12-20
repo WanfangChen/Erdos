@@ -1,4 +1,8 @@
-import Erdos279.Semigroup
+module
+
+public import Erdos279.Semigroup
+
+@[expose] public section
 
 /-!
 # Causal backup arithmetic

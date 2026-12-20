@@ -1,5 +1,9 @@
-import Erdos279.SieveArithmetic
-import Mathlib.NumberTheory.ArithmeticFunction.Moebius
+module
+
+public import Erdos279.SieveArithmetic
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
+
+@[expose] public section
 
 /-!
 # The Möbius density equals the totient density

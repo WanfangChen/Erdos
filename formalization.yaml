@@ -1,0 +1,97 @@
+version: "v0.4"
+project:
+  name: "Erdős Problem 279: one residue class modulo each prime covers a tail"
+  description: >-
+    For every integer k at least three there is a choice of one residue between
+    0 and p − 1 for each prime p such that every sufficiently large integer n
+    equals the chosen residue plus t times p for some prime p and integer t at
+    least k. A single choice works for the entire tail. The proof combines a
+    construction in stages with estimates for primes in arithmetic progressions
+    and an upper-bound sieve.
+  authors: [Wanfang Chen]
+  license: Apache-2.0
+  responsible_maintainers: [Wanfang Chen]
+classification:
+  arxiv: [math.NT]
+  msc2020: [11B25, 11N35, 11N37]
+sources:
+  - title: "One residue class modulo each prime can cover every sufficiently large integer"
+    authors: [Wanfang Chen]
+    id: "https://github.com/WanfangChen/Erdos/blob/585b714d5146fc12926dbff54bc0afd765452481/paper.pdf"
+    type: manuscript
+    relationship: adapts
+    note: >-
+      The formal proof gives the main theorem. It uses a direct two-residue
+      Selberg sieve for one estimate in the construction.
+  - title: "Erdős Problem 279"
+    id: "https://www.erdosproblems.com/279"
+    type: problem
+    relationship: background
+    contributors:
+      - name: Paul Erdős
+        role: problem proposer
+  - title: "Formal Conjectures, problem 279"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/ErdosProblems/279.lean"
+    type: formal statement
+    relationship: background
+    note: The compared proposition follows this encoding of the question.
+related_formalizations:
+  - id: "https://github.com/WanfangChen/Erdos/tree/585b714d5146fc12926dbff54bc0afd765452481"
+    relationship: builds-on
+    note: >-
+      Earlier version of this same development on Lean 4.27.0-rc1.
+      This port retains the bridge and uses Mathlib's Wiener–Ikehara theorem.
+  - id: "https://github.com/leanprover-community/mathlib4/tree/32d24245c7a12ded17325299fd41d412022cd3fe"
+    relationship: adapts
+    note: See NOTICE.md for attribution of the sieve modules.
+status:
+  scope: >-
+    The compared theorem is the affirmative answer for prime moduli with
+    canonical representatives. It proves no generalization to arbitrary sets
+    of moduli and does not give a numerical threshold.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: [GPT-5.6-sol]
+      tool_setup: >-
+        The manuscript credits OpenAI's GPT-5.6-sol with generating the
+        mathematical proof. The original Lean development accompanies the manuscript.
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: >-
+        Codex prepared the Lean module migration, the updated analytic
+        argument using Mathlib, the comparator files, and the submission metadata.
+  notes: >-
+    The author requested the port and confirmed responsibility for the proof.
+    The model attribution in the manuscript concerns the mathematical proof.
+    No further breakdown of the original formalization work is claimed.
+fidelity:
+  divergences: >-
+    The argument for the hard layers uses a different sieve estimate from
+    the manuscript. The conclusion is unchanged. Since t is at least k and k
+    is at least three, a natural number suffices for the integer quotient.
+    The function on all naturals is constrained only at primes. The bridge
+    handles the optional positivity of the common threshold by increasing it
+    to at least one. There are no extra mathematical assumptions.
+review:
+  status: "Original theorem statement independently compared with Formal Conjectures"
+  reviewers: [williamjblair, Deicyde]
+  notes: >-
+    Two contributors to google-deepmind/formal-conjectures pull request 4674
+    checked the original bridge against the statement and discussed the CI and
+    axiom checks. Those comments concern commit 585b714d, before this port.
+    No independent human review of the port or of the full argument is claimed.
+alignment:
+  namespace: Erdos279
+  statements:
+    - source: "Erdős Problem 279, main question"
+      lean: Erdos279.erdos_279
+      module: Solution
+      status: adapted
+      note: Uses Erdos279.deepMindErdos279Affirmative directly.
+acknowledgements: >-
+  The Formal Conjectures authors supplied the Lean statement. This work
+  uses Mathlib and builds on the analytic formalizations credited in NOTICE.md.

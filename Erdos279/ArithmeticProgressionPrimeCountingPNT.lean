@@ -1,5 +1,9 @@
-import Erdos279.ArithmeticProgressionChebyshevPNT
-import Erdos279.FixedProgressionPNT
+module
+
+public import Erdos279.ArithmeticProgressionChebyshevPNT
+public import Erdos279.FixedProgressionPNT
+
+@[expose] public section
 
 /-!
 # From Chebyshev theta to prime counting in an arithmetic progression

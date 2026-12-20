@@ -1,5 +1,9 @@
-import Erdos279.LocalDensityError
-import Erdos279.MobiusMainTerm
+module
+
+public import Erdos279.LocalDensityError
+public import Erdos279.MobiusMainTerm
+
+@[expose] public section
 
 /-!
 # Local density from a pointwise summatory approximation

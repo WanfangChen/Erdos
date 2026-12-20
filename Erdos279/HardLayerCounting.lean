@@ -1,5 +1,9 @@
-import Erdos279.HardLayerDecomposition
-import Erdos279.DeterministicOldPrimeSieve
+module
+
+public import Erdos279.HardLayerDecomposition
+public import Erdos279.DeterministicOldPrimeSieve
+
+@[expose] public section
 
 /-!
 # Exact finite counting by hard layers

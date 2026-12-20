@@ -1,4 +1,8 @@
-import Erdos279.ScaleTail
+module
+
+public import Erdos279.ScaleTail
+
+@[expose] public section
 
 /-!
 # The density window implies the prime-matching ratio window

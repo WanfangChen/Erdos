@@ -1,4 +1,8 @@
-import Erdos279.IntegralStageRatio
+module
+
+public import Erdos279.IntegralStageRatio
+
+@[expose] public section
 
 /-!
 # Reduction with the integral scale chosen automatically

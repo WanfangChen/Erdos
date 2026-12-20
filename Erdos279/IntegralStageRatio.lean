@@ -1,4 +1,8 @@
-import Erdos279.HardCapacityCoefficient
+module
+
+public import Erdos279.HardCapacityCoefficient
+
+@[expose] public section
 
 /-!
 # An integral geometric ratio attached to a large hub

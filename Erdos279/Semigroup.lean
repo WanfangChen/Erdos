@@ -1,4 +1,8 @@
-import Erdos279.Completion
+module
+
+public import Erdos279.Completion
+
+@[expose] public section
 
 /-!
 # The controller-prime semigroup

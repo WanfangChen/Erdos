@@ -1,4 +1,8 @@
-import Erdos279.HardStagePairing
+module
+
+public import Erdos279.HardStagePairing
+
+@[expose] public section
 
 /-!
 # A single assignment for all hard-target stages

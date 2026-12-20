@@ -1,5 +1,9 @@
-import Mathlib.Data.Nat.ChineseRemainder
-import Erdos279.LocalDensity
+module
+
+public import Mathlib.Data.Nat.ChineseRemainder
+public import Erdos279.LocalDensity
+
+@[expose] public section
 
 /-!
 # Translated progression classes

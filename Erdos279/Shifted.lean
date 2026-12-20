@@ -1,4 +1,8 @@
-import Erdos279.BasicLemmas
+module
+
+public import Erdos279.BasicLemmas
+
+@[expose] public section
 
 /-!
 # The shifted formulation

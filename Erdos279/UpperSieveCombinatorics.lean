@@ -1,4 +1,8 @@
-import Erdos279.TranslatedPrimeClasses
+module
+
+public import Erdos279.TranslatedPrimeClasses
+
+@[expose] public section
 
 /-!
 # Finite upper-sieve combinatorics
