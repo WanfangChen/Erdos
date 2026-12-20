@@ -71,7 +71,8 @@ theorem prepareDynamicBase_nonzero_of_never_mem
       intro hex
       obtain ⟨i, hi⟩ := hex
       exact hpNever i hi
-    simp [prepareDynamicBase, hpS, hnone]
+    simp only [prepareDynamicBase, dif_pos hpS, dif_neg hnone]
+    exact Nat.one_ne_zero
   · rw [prepareDynamicBase_of_not_in_reservoir
       h L R H scale k base p hpS]
     exact hbase p hpG hpS
